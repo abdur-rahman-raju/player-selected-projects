@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Virat_Kohli_portrait.jpg",
+    "country": "India",
+    "role": "Batter",
+    "rating": 95,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 800
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ROHIT_SHARMA.jpg",
+    "country": "India",
+    "role": "Batter",
+    "rating": 93,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 900
+  },
+  {
+    "id": 3,
+    "name": "Jasprit Bumrah",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jasprit_Bumrah.jpg",
+    "country": "India",
+    "role": "Bowler",
+    "rating": 96,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 300
+  },
+  {
+    "id": 4,
+    "name": "Hardik Pandya",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hardik_Pandya.jpg",
+    "country": "India",
+    "role": "All-Rounder",
+    "rating": 91,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1000
+  },
+  {
+    "id": 5,
+    "name": "MS Dhoni",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MS_Dhoni.jpg",
+    "country": "India",
+    "role": "Wicket-Keeper",
+    "rating": 94,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 200
+  },
+  {
+    "id": 6,
+    "name": "Ravindra Jadeja",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ravindra_Jadeja.jpg",
+    "country": "India",
+    "role": "All-Rounder",
+    "rating": 92,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 300
+  },
+  {
+    "id": 7,
+    "name": "Shakib Al Hasan",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakib_Al_Hasan_(2010).jpg",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 94,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 800
+  },
+  {
+    "id": 8,
+    "name": "Babar Azam",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Babar_Azam.jpg",
+    "country": "Pakistan",
+    "role": "Batter",
+    "rating": 93,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 700
+  },
+  {
+    "id": 9,
+    "name": "Kane Williamson",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kane_Williamson.jpg",
+    "country": "New Zealand",
+    "role": "Batter",
+    "rating": 92,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 200
+  },
+  {
+    "id": 10,
+    "name": "Joe Root",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Root.jpg",
+    "country": "England",
+    "role": "Batter",
+    "rating": 94,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 500
+  }
+]
